@@ -14,7 +14,7 @@ Each test season was predicted by a model trained only on earlier seasons (1,140
 
 **The model is about level with the bookmakers. It has no proven edge.** Over a longer test of 7,329 games (2020-21 to December 2026) it was 0.1 percentage points ahead, with a 95% interval of -0.3 to +0.5. Its probabilities were slightly less accurate than the bookmakers' own (log loss 0.970 against 0.967).
 
-Live picks are in `predictions_log.csv` and weekly scores in `tracking.csv`. Both are snapshots from December 2026.
+Live picks are in `predictions_log.csv` and weekly scores in `tracking.csv`. Both are updated every Monday and Friday during the season.
 
 ## How it works
 
