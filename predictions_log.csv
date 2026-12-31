@@ -1,0 +1,106 @@
+Div,Date,HomeTeam,AwayTeam,League,pH,pD,pA,pick,predicted_on,book_pH,book_pD,book_pA,book_pick
+E0,2026-12-19,Brentford,Newcastle,Premier League,0.511,0.264,0.225,H,2026-12-19,,,,
+E0,2026-12-19,Bournemouth,Coventry,Premier League,0.695,0.195,0.11,H,2026-12-19,,,,
+E0,2026-12-19,Leeds,Fulham,Premier League,0.501,0.253,0.247,H,2026-12-19,,,,
+E0,2026-12-19,Man City,Hull,Premier League,0.773,0.151,0.076,H,2026-12-19,,,,
+E0,2026-12-19,Liverpool,Tottenham,Premier League,0.58,0.252,0.169,H,2026-12-19,,,,
+I1,2026-12-19,Sassuolo,Parma,Serie A,0.486,0.275,0.239,H,2026-12-19,,,,
+I1,2026-12-19,Milan,Como,Serie A,0.376,0.304,0.32,H,2026-12-19,,,,
+I1,2026-12-19,Roma,Juventus,Serie A,0.595,0.235,0.17,H,2026-12-19,,,,
+SP1,2026-12-19,Sevilla,Santander,La Liga,0.575,0.259,0.166,H,2026-12-19,,,,
+SP1,2026-12-19,Valencia,Espanol,La Liga,0.386,0.342,0.272,H,2026-12-19,,,,
+SP1,2026-12-19,Osasuna,Villarreal,La Liga,0.233,0.279,0.488,A,2026-12-19,,,,
+SP1,2026-12-19,Barcelona,Sociedad,La Liga,0.874,0.083,0.042,H,2026-12-19,,,,
+E0,2026-12-20,Brighton,Ipswich,Premier League,0.791,0.134,0.075,H,2026-12-19,,,,
+E0,2026-12-20,Nott'm Forest,Everton,Premier League,0.503,0.253,0.244,H,2026-12-19,,,,
+E0,2026-12-20,Sunderland,Crystal Palace,Premier League,0.481,0.273,0.246,H,2026-12-19,,,,
+E0,2026-12-20,Arsenal,Man United,Premier League,0.711,0.146,0.142,H,2026-12-19,,,,
+I1,2026-12-20,Fiorentina,Bologna,Serie A,0.35,0.305,0.345,H,2026-12-19,,,,
+I1,2026-12-20,Torino,Cagliari,Serie A,0.478,0.297,0.226,H,2026-12-19,,,,
+I1,2026-12-20,Venezia,Monza,Serie A,0.419,0.28,0.302,H,2026-12-19,,,,
+I1,2026-12-20,Genoa,Udinese,Serie A,0.385,0.322,0.292,H,2026-12-19,,,,
+I1,2026-12-20,Atalanta,Napoli,Serie A,0.35,0.283,0.368,A,2026-12-19,,,,
+SP1,2026-12-20,Vallecano,Malaga,La Liga,0.699,0.182,0.119,H,2026-12-19,,,,
+SP1,2026-12-20,Celta,Ath Madrid,La Liga,0.235,0.221,0.544,A,2026-12-19,,,,
+SP1,2026-12-20,Alaves,Elche,La Liga,0.515,0.276,0.209,H,2026-12-19,,,,
+SP1,2026-12-20,Getafe,Levante,La Liga,0.397,0.303,0.3,H,2026-12-19,,,,
+SP1,2026-12-20,La Coruna,Real Madrid,La Liga,0.1,0.177,0.723,A,2026-12-19,,,,
+E0,2026-12-21,Chelsea,Aston Villa,Premier League,0.379,0.301,0.32,H,2026-12-19,,,,
+SP1,2026-12-21,Ath Bilbao,Betis,La Liga,0.454,0.281,0.264,H,2026-12-19,,,,
+E0,2026-12-26,Aston Villa,Leeds,Premier League,0.428,0.29,0.281,H,2026-12-22,0.438,0.273,0.29,H
+E0,2026-12-26,Everton,Sunderland,Premier League,0.532,0.283,0.185,H,2026-12-22,0.508,0.276,0.216,H
+E0,2026-12-26,Fulham,Brighton,Premier League,0.222,0.238,0.54,A,2026-12-22,0.238,0.258,0.504,A
+E0,2026-12-26,Hull,Liverpool,Premier League,0.116,0.179,0.705,A,2026-12-22,0.165,0.21,0.625,A
+E0,2026-12-26,Ipswich,Brentford,Premier League,0.187,0.203,0.61,A,2026-12-22,0.211,0.226,0.562,A
+E0,2026-12-26,Newcastle,Man City,Premier League,0.227,0.23,0.543,A,2026-12-22,0.249,0.236,0.515,A
+E0,2026-12-26,Tottenham,Bournemouth,Premier League,0.416,0.261,0.323,H,2026-12-22,0.429,0.266,0.305,H
+E0,2026-12-27,Coventry,Chelsea,Premier League,0.158,0.233,0.609,A,2026-12-22,0.201,0.219,0.58,A
+E0,2026-12-27,Crystal Palace,Arsenal,Premier League,0.117,0.173,0.71,A,2026-12-22,0.145,0.201,0.654,A
+E0,2026-12-27,Man United,Nott'm Forest,Premier League,0.453,0.281,0.266,H,2026-12-22,0.45,0.255,0.295,H
+E0,2026-12-29,Everton,Man City,Premier League,0.173,0.219,0.609,A,2026-12-29,0.19,0.22,0.59,A
+E0,2026-12-29,Hull,Leeds,Premier League,0.178,0.273,0.549,A,2026-12-29,0.212,0.268,0.52,A
+E0,2026-12-29,Tottenham,Brighton,Premier League,0.268,0.275,0.457,A,2026-12-29,0.299,0.277,0.425,A
+E0,2026-12-30,Aston Villa,Liverpool,Premier League,0.394,0.268,0.338,H,2026-12-30,0.381,0.245,0.374,H
+E0,2026-12-30,Coventry,Brentford,Premier League,0.184,0.221,0.595,A,2026-12-30,0.217,0.233,0.549,A
+E0,2026-12-30,Crystal Palace,Bournemouth,Premier League,0.21,0.27,0.519,A,2026-12-30,0.264,0.26,0.475,A
+E0,2026-12-30,Fulham,Arsenal,Premier League,0.148,0.202,0.65,A,2026-12-30,0.147,0.227,0.626,A
+E0,2026-12-30,Ipswich,Chelsea,Premier League,0.176,0.236,0.587,A,2026-12-30,0.19,0.238,0.571,A
+E0,2026-12-30,Man United,Sunderland,Premier League,0.68,0.193,0.128,H,2026-12-30,0.598,0.221,0.181,H
+E0,2026-12-30,Newcastle,Nott'm Forest,Premier League,0.471,0.29,0.239,H,2026-12-30,0.475,0.268,0.257,H
+E0,2027-01-01,Leeds,Everton,Premier League,0.571,0.241,0.188,H,2026-12-30,0.539,0.258,0.203,H
+E0,2027-01-02,Arsenal,Ipswich,Premier League,0.858,0.1,0.042,H,2026-12-30,0.788,0.134,0.078,H
+E0,2027-01-02,Bournemouth,Aston Villa,Premier League,0.445,0.299,0.256,H,2026-12-30,0.43,0.255,0.315,H
+E0,2027-01-02,Brentford,Crystal Palace,Premier League,0.617,0.234,0.148,H,2026-12-30,0.574,0.225,0.201,H
+E0,2027-01-02,Brighton,Man United,Premier League,0.644,0.177,0.179,H,2026-12-30,0.566,0.225,0.21,H
+E0,2027-01-02,Liverpool,Coventry,Premier League,0.829,0.089,0.082,H,2026-12-30,0.754,0.146,0.1,H
+E0,2027-01-02,Nott'm Forest,Fulham,Premier League,0.518,0.265,0.217,H,2026-12-30,0.492,0.272,0.235,H
+E0,2027-01-02,Sunderland,Hull,Premier League,0.506,0.292,0.202,H,2026-12-30,0.472,0.286,0.242,H
+I1,2027-01-02,Cagliari,Genoa,Serie A,0.338,0.319,0.343,H,2026-12-30,0.352,0.315,0.333,H
+I1,2027-01-02,Fiorentina,Lazio,Serie A,0.257,0.269,0.474,A,2026-12-30,0.281,0.25,0.468,A
+I1,2027-01-02,Monza,Milan,Serie A,0.179,0.241,0.581,A,2026-12-30,0.209,0.248,0.543,A
+I1,2027-01-02,Roma,Frosinone,Serie A,0.66,0.189,0.152,H,2026-12-30,0.642,0.183,0.174,H
+I1,2027-01-02,Torino,Venezia,Serie A,0.359,0.341,0.3,H,2026-12-30,0.415,0.295,0.29,H
+SP1,2027-01-02,Espanol,Barcelona,La Liga,0.05,0.084,0.866,A,2026-12-30,0.068,0.119,0.814,A
+SP1,2027-01-02,Levante,Valencia,La Liga,0.361,0.329,0.31,H,2026-12-30,0.373,0.288,0.339,H
+SP1,2027-01-02,Sociedad,Osasuna,La Liga,0.575,0.232,0.193,H,2026-12-30,0.577,0.226,0.198,H
+SP1,2027-01-02,Vallecano,Ath Madrid,La Liga,0.182,0.206,0.613,A,2026-12-30,0.202,0.237,0.561,A
+E0,2027-01-03,Chelsea,Newcastle,Premier League,0.525,0.267,0.209,H,2026-12-30,0.517,0.24,0.243,H
+E0,2027-01-03,Man City,Tottenham,Premier League,0.597,0.22,0.183,H,2026-12-30,0.563,0.224,0.213,H
+I1,2027-01-03,Bologna,Juventus,Serie A,0.191,0.318,0.491,A,2026-12-30,0.247,0.285,0.468,A
+I1,2027-01-03,Como,Lecce,Serie A,0.716,0.178,0.106,H,2026-12-30,0.737,0.16,0.102,H
+I1,2027-01-03,Inter,Sassuolo,Serie A,0.794,0.126,0.081,H,2026-12-30,0.757,0.141,0.102,H
+I1,2027-01-03,Parma,Napoli,Serie A,0.106,0.163,0.731,A,2026-12-30,0.131,0.2,0.668,A
+I1,2027-01-03,Udinese,Atalanta,Serie A,0.23,0.262,0.508,A,2026-12-30,0.285,0.26,0.455,A
+SP1,2027-01-03,Celta,La Coruna,La Liga,0.503,0.264,0.233,H,2026-12-30,0.495,0.266,0.239,H
+SP1,2027-01-03,Malaga,Elche,La Liga,0.31,0.32,0.37,H,2026-12-30,0.378,0.266,0.356,H
+SP1,2027-01-03,Real Madrid,Getafe,La Liga,0.885,0.066,0.049,H,2026-12-30,0.87,0.086,0.045,H
+SP1,2027-01-03,Santander,Ath Bilbao,La Liga,0.155,0.232,0.613,A,2026-12-30,0.225,0.225,0.551,A
+SP1,2027-01-03,Villarreal,Sevilla,La Liga,0.453,0.291,0.256,H,2026-12-30,0.494,0.248,0.258,H
+SP1,2027-01-04,Betis,Alaves,La Liga,0.556,0.253,0.191,H,2026-12-30,0.563,0.229,0.208,H
+E0,2027-01-05,Arsenal,Brentford,Premier League,0.5,0.258,0.243,H,2026-12-30,,,,
+E0,2027-01-05,Brighton,Bournemouth,Premier League,0.476,0.242,0.281,H,2026-12-30,,,,
+E0,2027-01-05,Everton,Aston Villa,Premier League,0.457,0.3,0.243,H,2026-12-30,,,,
+E0,2027-01-05,Nott'm Forest,Hull,Premier League,0.463,0.291,0.246,H,2026-12-30,,,,
+E0,2027-01-05,Sunderland,Liverpool,Premier League,0.458,0.28,0.262,H,2026-12-30,,,,
+I1,2027-01-05,Genoa,Monza,Serie A,0.379,0.331,0.29,H,2026-12-30,0.396,0.289,0.314,H
+I1,2027-01-05,Milan,Fiorentina,Serie A,0.496,0.292,0.212,H,2026-12-30,0.527,0.241,0.232,H
+I1,2027-01-05,Venezia,Roma,Serie A,0.148,0.178,0.674,A,2026-12-30,0.167,0.208,0.625,A
+E0,2027-01-06,Crystal Palace,Chelsea,Premier League,0.439,0.29,0.271,H,2026-12-30,,,,
+E0,2027-01-06,Fulham,Tottenham,Premier League,0.435,0.277,0.288,H,2026-12-30,,,,
+E0,2027-01-06,Ipswich,Coventry,Premier League,0.499,0.227,0.273,H,2026-12-30,,,,
+E0,2027-01-06,Leeds,Man City,Premier League,0.461,0.253,0.286,H,2026-12-30,,,,
+I1,2027-01-06,Atalanta,Como,Serie A,0.273,0.305,0.423,A,2026-12-30,0.303,0.253,0.444,A
+I1,2027-01-06,Frosinone,Bologna,Serie A,0.404,0.264,0.331,H,2026-12-30,0.406,0.25,0.344,H
+I1,2027-01-06,Juventus,Torino,Serie A,0.661,0.215,0.125,H,2026-12-30,0.629,0.218,0.153,H
+I1,2027-01-06,Lazio,Inter,Serie A,0.297,0.311,0.391,A,2026-12-30,0.352,0.251,0.398,A
+I1,2027-01-06,Lecce,Parma,Serie A,0.53,0.296,0.174,H,2026-12-30,0.468,0.281,0.25,H
+E0,2027-01-07,Man United,Newcastle,Premier League,0.448,0.316,0.237,H,2026-12-30,,,,
+I1,2027-01-07,Napoli,Cagliari,Serie A,0.694,0.199,0.107,H,2026-12-30,0.661,0.2,0.139,H
+I1,2027-01-07,Sassuolo,Udinese,Serie A,0.382,0.307,0.311,H,2026-12-30,0.412,0.275,0.313,H
+SP1,2027-01-08,Elche,Getafe,La Liga,0.386,0.289,0.325,H,2026-12-30,0.388,0.301,0.311,H
+I1,2027-01-09,Bologna,Genoa,Serie A,0.446,0.286,0.268,H,2026-12-30,,,,
+I1,2027-01-09,Monza,Frosinone,Serie A,0.502,0.25,0.248,H,2026-12-30,,,,
+I1,2027-01-09,Roma,Milan,Serie A,0.461,0.281,0.257,H,2026-12-30,,,,
+SP1,2027-01-09,Ath Madrid,Santander,La Liga,0.819,0.123,0.057,H,2026-12-30,0.785,0.126,0.09,H
+SP1,2027-01-09,La Coruna,Vallecano,La Liga,0.383,0.298,0.319,H,2026-12-30,0.396,0.278,0.326,H
+SP1,2027-01-09,Real Madrid,Levante,La Liga,0.898,0.064,0.038,H,2026-12-30,0.881,0.072,0.047,H

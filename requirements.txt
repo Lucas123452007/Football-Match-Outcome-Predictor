@@ -1,0 +1,4 @@
+numpy>=2
+pandas>=3,<4
+scikit-learn>=1.7,<1.14
+xgboost>=3
